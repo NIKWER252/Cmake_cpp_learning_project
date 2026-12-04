@@ -65,3 +65,7 @@ add_executable(Lab6_all Lab6/Lab6_all.cpp)
 
 add_executable(Lab7_n1 Lab7/Lab7_n1.cpp)
 add_executable(Lab7_n2 Lab7/Lab7_n2.cpp)
+add_executable(Lab7_n3 Lab7/Lab7_n3.cpp)
+add_executable(Lab7_n4 Lab7/Lab7_n4.cpp)
+add_executable(Lab7_n5 Lab7/Lab7_n5.cpp)
+add_executable(Lab7_all Lab7/Lab7_all.cpp)
